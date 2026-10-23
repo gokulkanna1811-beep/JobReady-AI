@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobReady AI | Your Career Copilot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a class="logo" href="#">JobReady<span>AI</span></a>
+        <span class="nav-label">YOUR CAREER COPILOT</span>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <div class="tag">
+                <span class="dot"></span>
+                YOUR NEXT OPPORTUNITY STARTS HERE
+            </div>
+
+            <h1>Your Resume.<br>
+                Your <span class="gradient-text">Next Chapter.</span>
+            </h1>
+
+            <p class="subtitle">
+                Discover how well your resume matches your dream job.
+                Find skill gaps and get ready for your next opportunity.
+            </p>
+
+            <div class="features">
+                <div class="feature-card">
+                    <span class="feature-icon">📄</span>
+                    <h3>Resume Analysis</h3>
+                    <p>Understand your resume strengths.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🎯</span>
+                    <h3>Skills Matching</h3>
+                    <p>Compare your skills with job needs.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-icon">🚀</span>
+                    <h3>Career Growth</h3>
+                    <p>Discover what to improve next.</p>
+                </div>
+            </div>
+
+            <button class="primary-btn" onclick="document.getElementById('analyzer').scrollIntoView({behavior:'smooth'})">
+                Start Resume Analysis <span>→</span>
+            </button>
+
+            <p class="note">Free to try · Built for your career journey</p>
+        </section>
+
+        <section class="analyzer" id="analyzer">
+            <div class="section-label">GET STARTED</div>
+            <h2>Let's match you with your next role.</h2>
+            <p>Your resume and target job are all we need to begin.</p>
+            
+<div class="upload-area">
+    <label for="resumeFile">📄 Upload Your Resume (PDF)</label>
+    <input type="file" id="resumeFile" accept=".pdf,application/pdf">
+
+    <p id="fileName">Choose your resume PDF file</p>
+</div>
+
+<div class="job-description">
+    <label for="jobDescription">🎯 Paste Job Description</label>
+    <textarea
+        id="jobDescription"
+        rows="7"
+        placeholder="Paste the job description here... Example: Data Analyst with SQL, Excel, Power BI, and Python skills."
+    ></textarea>
+</div>
+
+<button type="button" id="analyzeBtn" class="primary-btn">
+    Analyze My Resume →
+</button>
+
+<div id="analysisResult"></div>
+
+
+        </section>
+    </main>
+
+    <footer>JobReady AI · Helping you take the next step in your career.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
